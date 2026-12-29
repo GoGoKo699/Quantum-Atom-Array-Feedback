@@ -1,0 +1,16 @@
+# Quantum feedback for atom arrays
+
+Question: how much information must an optical receiver send to select one occupied site in every five-trap set?
+
+Read README.md for the result and learning/README.md for the scientific story.
+Use learning/MILESTONES.md for M01–M30 and learning/ANCHOR_BRIDGE.md for the Watrous bridge.
+
+- science/README.md defines the optical states, message and entire-word success criterion.
+- science/exclusion.md gives the brightness threshold, tensor upper bound, fully separable obstruction and counting example.
+- science/converse.md proves the bit lower bound from label coherence.
+- science/receiver.md constructs the safe ensemble and the optical isometry via sparse soft covering.
+- science/assembly.md separates perfect classical occupancy data and final movement from the optical result.
+- references/RELATED_WORK.md and references/references.bib distinguish the local threshold and established methods from the array claim.
+- verification/README.md describes how to run python3 verification/check.py and interpret its finite checks.
+
+The label register is inaccessible. The detector brightness is per occupied site and its phase is known. Keep the vacancy regime, complete-word failure criterion and timing before the final transport loss. The optimal bit rate permits unrestricted collective quantum processing. The result makes no efficiency or fluorescence performance claim.
