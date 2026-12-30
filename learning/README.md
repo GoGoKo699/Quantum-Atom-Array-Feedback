@@ -7,6 +7,7 @@ Suppose the only empty trap is north of the center. Any of four answers works. A
 1. Start with [the model](../science/README.md). For a concrete scale take $`N=10^6`$ and $`\delta=10^{-4}`$. The expected number of holes is 500, while the expected number of crosses with two or more is at most 0.1. This is the useful separation of scales.
 2. Read [the exclusion argument](../science/exclusion.md). Only the **other four** labels survive after a specific choice. That count will appear again in the entropy bound.
 3. Use the [bridge to John Watrous](ANCHOR_BRIDGE.md) to turn measurement outcomes into states of an auxiliary register. Then follow the [converse](../science/converse.md) and [construction](../science/receiver.md) together.
-4. Finish with the [classical image and final motion](../science/assembly.md). Compare the costs of obtaining a usable plan, sending the plan and carrying it out.
+4. In [the shared-phase proof](../science/shared-phase.md), compare the detector's shift of the bright photon count to its natural fluctuation.
+5. Finish with the [classical image and final motion](../science/assembly.md). Compare the costs of obtaining a usable plan, sending the plan and carrying it out.
 
 The [milestones](MILESTONES.md) trace those steps in detail. The [verification guide](../verification/README.md) offers a shorter numerical route through the critical matrices.

@@ -18,3 +18,7 @@ Our question concerns the information in **one fresh image** before a final loca
 The new calculation links a requirement on a physical action to a forced redistribution of coherence in the label register. The [entropy cost](../science/converse.md) and a matching supported ensemble give an exact leading coefficient. The mechanism also explains why one cannot substitute the cost of describing a classical avoidance plan.
 
 The [educational bridge](../learning/ANCHOR_BRIDGE.md) identifies the standard purification, information and measurement tools. These comparisons concern the stated model and do not claim exhaustive bibliographic priority.
+
+## Optical phase
+
+[Bartlett, Rudolph and Spekkens, §§II.B and IV.A](https://arxiv.org/abs/quant-ph/0610030) explain number sectors and relational phase. [Barnett and Croke](https://arxiv.org/abs/0810.1970) review optical state discrimination. The [invariant receiver](../science/shared-phase.md) supplies a quantitative transfer for the complete vacancy-dependent message distribution. The essential estimates use the small second moment of the hole count relative to image size. No claim is made that a cavity or fluorescence readout automatically realizes this signal model.
