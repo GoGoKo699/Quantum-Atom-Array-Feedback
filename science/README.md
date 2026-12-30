@@ -21,7 +21,7 @@ Each site emits one mode at the receiver. Vacuum $`|0\rangle`$ denotes a vacancy
 r=|\langle0|\alpha\rangle|^2=e^{-\mu}.
 ```
 
-The phase reference is available. The brightness $`\mu`$ is the mean at the detector for an occupied site. The average total signal is $`5N(1-\delta)\mu`$ photons. Image formation does not change the labels. The two-dimensional span of the possible states per site suffices for all measurement arguments when $`\mu>0`$.
+The baseline assumes a phase reference. The [common-phase extension](shared-phase.md) removes it. The brightness $`\mu`$ is the mean at the detector for an occupied site. The average total signal is $`5N(1-\delta)\mu`$ photons. Image formation does not change the labels. The two-dimensional span of the possible states per site suffices for all measurement arguments when $`\mu>0`$.
 
 The camera performs any joint measurement on the modes, with arbitrary local ancillas, and sends a single classical message to the controller. With at most $`2^B`$ messages the controller chooses a word in $`\{1,\ldots,5\}^N`$, naming one site in each set. They may agree in advance on a list of words. They have no entanglement between them, extra defect data or second image. Classical coins independent of the pattern can be fixed to a favorable seed. Thus a measurement with a deterministic word per outcome suffices. A run succeeds if every selected site is occupied. No run is discarded.
 
@@ -50,4 +50,6 @@ There exists a sequence with success tending to one and ratio converging to $`5r
 | Can one measurement attain that rate? | [A covering construction](receiver.md) decomposes the label state and samples a list of words. |
 | Which costs are specific to a quantum image? | [Classical reference and assembly](assembly.md) compares perfectly known labels and separates selection from transport. |
 
-The assumptions exclude incoherent fluorescence, fluctuating phase, image-induced loss, imperfectly resolved modes and constraints on receiver complexity. Those effects can change the experiment. The purpose of five candidates is to model a single nearest-neighbor restoration step, with nonoverlapping choices across the array.
+With a single unknown common phase, the [invariant receiver](shared-phase.md) retains the threshold and leading communication law using unrestricted joint processing. The positive result here does not require the invariant receiver to factor across sets.
+
+The assumptions exclude incoherent fluorescence, independent phase fluctuations, image-induced loss, imperfectly resolved modes and constraints on receiver complexity. Those effects can change the experiment. The purpose of five candidates is to model a single nearest-neighbor restoration step, with nonoverlapping choices across the array.

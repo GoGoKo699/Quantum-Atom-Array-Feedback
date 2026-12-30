@@ -20,3 +20,7 @@ In the label basis, the off-diagonal entry before receiving a message is the pro
 A single valid choice removes one row and column from the single-hole part of the label matrix. To recover the old matrix by averaging five such choices, the retained distinct-hole coherences must grow by a factor $`5/3`$. A diagonal hole term grows by $`5/4`$. Compare these multipliers with the [verification calculation](../verification/README.md).
 
 The textbook supplies the general tools. The five-choice decomposition, sparse whole-array entropy argument and feedback coefficient depend on this problem's success requirement.
+
+## A purification that the camera never prepares
+
+In [the common-phase argument](../science/shared-phase.md), compare §2.1.3 with §3.1.1. A formal register carrying total photon count t is traced out. Within t=1, one photon in the uniform mode and one photon in a dark mode are alternatives that can interfere. Measuring every mode separately would distinguish them and destroy this comparison. The two purifications bound the probability error of an invariant measurement without giving the camera a new optical reference.

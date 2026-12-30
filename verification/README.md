@@ -24,3 +24,7 @@ The check constructs **optical kets** in an orthonormal two-state basis before b
 At vacancy probability 0.000001 the difference of small spectral masses, divided by the vacancy probability, agrees with the predicted coefficient within 0.00002. The entropy ratio converges much more slowly. The four entries use vacancy probabilities from 0.001 to one billionth, decreasing by factors of 100. The final check enumerates all occupancy patterns and recomputes [direct counting failure](../science/exclusion.md).
 
 These checks cover local matrices and one detector baseline. They do not simulate a collective receiver on a large array or establish the asymptotic rates. Those statements use the [entropy converse](../science/converse.md) and [covering proof](../science/receiver.md).
+
+## Common-phase sectors
+
+Run `python3 verification/check_phase.py` with NumPy. Each row prints a bright mean and the half trace error after summing over total counts with a dark Poisson mean of one. The retained mass is checked to within 10⁻¹². The script compares with the analytical bound and verifies that independent number measurements would remove a large off-diagonal element. It tests the sector operation on a small example. The [full-image argument](../science/shared-phase.md) separately averages over vacancies.
