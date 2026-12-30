@@ -32,6 +32,14 @@ The result concerns selecting live sources **before** motion. An [ideal grid exa
 - Compare [earlier results](references/RELATED_WORK.md) and their [bibliographic records](references/references.bib). For retrieval, see [llms.txt](llms.txt).
 - Run `python3 verification/check.py` with Python 3.10 or later and NumPy. Also run `python3 verification/check_phase.py` for the sector test. The [verification guide](verification/README.md) explains the expected matrix, entropy and loss checks.
 
+## One phase for an entire image
+
+At the known-phase two-bank exclusion boundary, the optimal chance that every cell passes stays bounded away from both zero and one without a phase standard.
+
+The common optical phase forces a single photon total for the entire array, and the uniform modes supply an internal reference. See also [Quantum-Exclusion-Multiplicativity](https://github.com/GoGoKo699/Quantum-Exclusion-Multiplicativity). Exclusion of one pair of letters gives a polygon equality for each cell.
+
+[Result and argument](science/phase-boundary.md)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

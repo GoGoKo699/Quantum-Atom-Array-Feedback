@@ -11,3 +11,9 @@ Suppose the only empty trap is north of the center. Any of four answers works. A
 5. Finish with the [classical image and final motion](../science/assembly.md). Compare the costs of obtaining a usable plan, sending the plan and carrying it out.
 
 The [milestones](MILESTONES.md) trace those steps in detail. The [verification guide](../verification/README.md) offers a shorter numerical route through the critical matrices.
+
+## One phase for an entire image
+
+Use [John Watrous, *The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), §§2.3 and 3.1.2 alongside the existing milestones. Collect the uniform mode of each bank. Compare estimating its phase with projecting onto the total photon number of the complete image. Why would resolving every cell separately lose information?
+
+[Work through the argument](../science/phase-boundary.md).
