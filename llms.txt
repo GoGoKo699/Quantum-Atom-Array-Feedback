@@ -14,3 +14,6 @@ Use learning/MILESTONES.md for M01–M30 and learning/ANCHOR_BRIDGE.md for the W
 - verification/README.md describes how to run python3 verification/check.py and interpret its finite checks.
 
 The label register is inaccessible. Brightness is per occupied site. science/shared-phase.md removes the external phase standard when one common phase multiplies the array. Keep the global invariant measurement and the sparse second moment condition together. Run verification/check_phase.py for the additional test. Keep the vacancy regime, complete-word failure criterion and timing before the final transport loss. The optimal bit rate permits unrestricted collective quantum processing. The result makes no efficiency or fluorescence performance claim.
+
+One phase for an entire image — science/phase-boundary.md
+At the known-phase two-bank exclusion boundary, the optimal chance that every cell passes stays bounded away from both zero and one without a phase standard.
