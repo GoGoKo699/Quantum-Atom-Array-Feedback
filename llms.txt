@@ -17,3 +17,9 @@ The label register is inaccessible. Brightness is per occupied site. science/sha
 
 One phase for an entire image — science/phase-boundary.md
 At the known-phase two-bank exclusion boundary, the optimal chance that every cell passes stays bounded away from both zero and one without a phase standard.
+
+## How quickly does the whole array become reliable?
+
+[Result, assumptions and limitations](science/brightness-window.md) · [Worked question](learning/README.md) · [Finite check](verification/check_brightness_window.py)
+
+At a known vacancy count of order the three-quarter power of the array size, compare the mean and standard deviation of the dark photon number. Which one sets the distance after recentering the comparison register?
