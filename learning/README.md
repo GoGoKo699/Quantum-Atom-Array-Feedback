@@ -17,3 +17,9 @@ The [milestones](MILESTONES.md) trace those steps in detail. The [verification g
 Use [John Watrous, *The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), §§2.3 and 3.1.2 alongside the existing milestones. Collect the uniform mode of each bank. Compare estimating its phase with projecting onto the total photon number of the complete image. Why would resolving every cell separately lose information?
 
 [Work through the argument](../science/phase-boundary.md).
+
+## How quickly does the whole array become reliable?
+
+At a known vacancy count of order the three-quarter power of the array size, compare the mean and standard deviation of the dark photon number. Which one sets the distance after recentering the comparison register?
+
+[Work through the argument](../science/brightness-window.md) · [Check a finite case](../verification/check_brightness_window.py)

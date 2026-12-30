@@ -26,6 +26,10 @@ Here the vacancies are independent with probability $`\delta`$, with $`N\delta\t
 
 The result concerns selecting live sources **before** motion. An [ideal grid example](science/assembly.md) charges one final movement step and its losses. The optical model assumes a nondestructive, phase-preserving image. It does not specify a fluorescence camera or an efficient optical circuit.
 
+## How quickly does the whole array become reliable?
+
+With unrestricted feedback the brightness transition has width $`1/\sqrt{5N\delta}`$. The same limiting success curve holds with one unknown common optical phase. [Proof and example](science/brightness-window.md)
+
 ## Read and reproduce
 
 - Start with the [learning guide](learning/README.md), [30 milestones](learning/MILESTONES.md) or [source bridge](learning/ANCHOR_BRIDGE.md).
